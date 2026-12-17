@@ -1,0 +1,17 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+.vite/
+
+# Local environment & runtime user/practice state
+.env
+.env.*
+data/users.json
+data/*.tmp
+practice/
+.impeccable/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

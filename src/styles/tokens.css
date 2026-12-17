@@ -1,0 +1,165 @@
+/* =========================================================
+   FPT STUDY HUB — Warm Alabaster Paper & FPT Burnt Sienna
+   Anthropic / Claude-Caliber Editorial Typography & Tactile Craft
+   Light: #FAF8F4 Alabaster + #181614 Ink + #B93815 Burnt Sienna
+   Dark:  #121110 Warm Obsidian + #F4F1EA Bone + #E0562B Terracotta
+   ========================================================= */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Ground & plates (Warm Alabaster Paper) */
+  --bg: #FAF8F4;
+  --bg-subtle: #F3EFE8;
+  --surface: #FFFFFF;
+  --surface-hover: #F6F3EC;
+  --surface-raised: #FFFFFF;
+  --inset: #ECE7DE;
+  --topbar-glass: rgba(250, 248, 244, 0.84);
+
+  /* Ink */
+  --ink: #181614;
+  --ink-secondary: #3B3732;
+  --ink-muted: #615B53;
+  --ink-faint: #8E867B;
+
+  /* Translucent precision hairlines */
+  --border: rgba(28, 24, 20, 0.09);
+  --border-strong: rgba(28, 24, 20, 0.16);
+
+  /* Primary solid CTA (FPT Burnt Sienna / Terracotta) */
+  --btn-solid-bg: #B93815;
+  --btn-solid-hover: #9A2E10;
+  --btn-solid-fg: #FFFFFF;
+
+  /* Primary Accent */
+  --accent: #B93815;
+  --accent-hover: #9A2E10;
+  --accent-soft: rgba(185, 56, 21, 0.08);
+  --accent-border: rgba(185, 56, 21, 0.22);
+  --on-accent: #FFFFFF;
+
+  /* Semantic aliases */
+  --brand: #B93815;
+  --brand-soft: rgba(185, 56, 21, 0.08);
+  --brand-border: rgba(185, 56, 21, 0.22);
+
+  /* Tactile elevation tokens */
+  --shadow-card: 0 1px 2px rgba(24, 20, 16, 0.04), 0 4px 12px -4px rgba(24, 20, 16, 0.05);
+  --shadow-btn-primary: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 1px 2px rgba(24, 20, 16, 0.16), 0 3px 8px -2px rgba(185, 56, 21, 0.24);
+  --shadow-btn-line: inset 0 1px 0 rgba(255, 255, 255, 0.75), 0 1px 2px rgba(24, 20, 16, 0.05);
+
+  /* Understated semantics */
+  --success: #15803D;
+  --success-soft: #ECFDF3;
+  --success-border: #B7E4C7;
+
+  --warning: #B45309;
+  --warning-soft: #FEF7EC;
+  --warning-border: #F5D5A7;
+
+  --danger: #B91C1C;
+  --danger-soft: #FEF2F2;
+  --danger-border: #F6C3C3;
+
+  --info: #0369A1;
+  --info-soft: #F0F9FF;
+  --info-border: #BAE6FD;
+
+  /* Code surface */
+  --code-bg: #161412;
+  --code-ink: #F4F1EA;
+  --code-border: #2B2723;
+
+  /* Overlay (elevated dialogs/menus only) */
+  --backdrop: rgba(24, 22, 20, 0.44);
+  --shadow-float: 0 18px 40px -12px rgba(24, 20, 16, 0.18), 0 2px 6px rgba(24, 20, 16, 0.06);
+
+  /* Selection */
+  --selection-bg: rgba(185, 56, 21, 0.16);
+  --selection-ink: #181614;
+
+  /* Editorial & Technical Typography */
+  --font-serif: 'Source Serif 4', 'Be Vietnam Pro', Georgia, serif;
+  --font-display: 'Source Serif 4', 'Be Vietnam Pro', Georgia, serif;
+  --font-sans: 'Be Vietnam Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --tracking-display: -0.022em;
+  --tracking-label: 0.05em;
+
+  /* Refined tactile radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 6px;
+
+  /* Layout metrics */
+  --topbar-h: 52px;
+  --sidebar-w: 284px;
+  --hairline: 1px solid var(--border);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #121110;
+  --bg-subtle: #181715;
+  --surface: #1D1C19;
+  --surface-hover: #252320;
+  --surface-raised: #22201D;
+  --inset: #0D0C0B;
+  --topbar-glass: rgba(18, 17, 16, 0.84);
+
+  --ink: #F4F1EA;
+  --ink-secondary: #D6D1C7;
+  --ink-muted: #9E988E;
+  --ink-faint: #6E6960;
+
+  --border: rgba(244, 241, 234, 0.09);
+  --border-strong: rgba(244, 241, 234, 0.16);
+
+  --btn-solid-bg: #D94E24;
+  --btn-solid-hover: #E85D33;
+  --btn-solid-fg: #FFFFFF;
+
+  --accent: #E0562B;
+  --accent-hover: #F0683D;
+  --accent-soft: rgba(224, 86, 43, 0.14);
+  --accent-border: rgba(224, 86, 43, 0.32);
+  --on-accent: #FFFFFF;
+
+  --brand: #E0562B;
+  --brand-soft: rgba(224, 86, 43, 0.14);
+  --brand-border: rgba(224, 86, 43, 0.32);
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.32), 0 6px 16px -6px rgba(0, 0, 0, 0.45);
+  --shadow-btn-primary: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 1px 3px rgba(0, 0, 0, 0.45);
+  --shadow-btn-line: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 1px 2px rgba(0, 0, 0, 0.3);
+
+  --success: #34D399;
+  --success-soft: rgba(52, 211, 153, 0.12);
+  --success-border: rgba(52, 211, 153, 0.3);
+
+  --warning: #FBBF24;
+  --warning-soft: rgba(251, 191, 36, 0.12);
+  --warning-border: rgba(251, 191, 36, 0.3);
+
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.12);
+  --danger-border: rgba(248, 113, 113, 0.32);
+
+  --info: #38BDF8;
+  --info-soft: rgba(56, 189, 248, 0.12);
+  --info-border: rgba(56, 189, 248, 0.3);
+
+  --code-bg: #0D0C0B;
+  --code-ink: #F4F1EA;
+  --code-border: rgba(244, 241, 234, 0.12);
+
+  --backdrop: rgba(8, 7, 6, 0.72);
+  --shadow-float: 0 22px 48px -14px rgba(0, 0, 0, 0.72), 0 2px 8px rgba(0, 0, 0, 0.42);
+
+  --selection-bg: rgba(224, 86, 43, 0.28);
+  --selection-ink: #F4F1EA;
+}
